@@ -1,4 +1,4 @@
-# Brickfolio 99Rs Consultation Landing Page
+# Brickfolio Consultation Landing Page
 
 This project is a responsive React JS landing page created for the Brickfolio 99Rs Consultation design assignment. The page is based on the provided Figma design and focuses on presenting a home-buying consultation offer with clear sections, strong call-to-action buttons, service highlights, testimonials, FAQs, and pricing information.
 
