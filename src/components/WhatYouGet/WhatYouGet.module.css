@@ -1,0 +1,166 @@
+.section {
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+  height: 911.04px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #ffe4d3;
+  font-family: "Poppins", sans-serif;
+}
+
+.leftBlock {
+  position: absolute;
+  left: 86px;
+  top: 115px;
+  width: 742px;
+}
+
+.title {
+  width: 610px;
+  margin: 0;
+  color: #000000;
+  font-size: 53px;
+  font-weight: 600;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.list {
+  margin-top: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.listItem {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.iconWrap {
+  position: relative;
+  width: 86.03px;
+  height: 84.92px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.circleIcon {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.calendarIcon {
+  position: relative;
+  z-index: 1;
+  width: 38px;
+  height: 38px;
+  display: block;
+  object-fit: contain;
+}
+
+.listItem p {
+  width: 635.7px;
+  margin: 0;
+  color: #000000;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.image {
+  position: absolute;
+  left: 853px;
+  top: 105px;
+  width: 520px;
+  height: 685.01px;
+  border: 5px solid #ff7a00;
+  border-radius: 26px;
+  object-fit: cover;
+}
+
+@media (max-width: 1200px) {
+  .section {
+    height: auto;
+    padding: 72px 40px;
+  }
+
+  .leftBlock,
+  .image {
+    position: static;
+  }
+
+  .leftBlock {
+    width: 100%;
+  }
+
+  .title {
+    width: 100%;
+    font-size: clamp(36px, 5vw, 53px);
+    line-height: 1.12;
+  }
+
+  .listItem p {
+    width: 100%;
+    font-size: clamp(20px, 3vw, 28px);
+    line-height: 1.25;
+  }
+
+  .image {
+    display: block;
+    width: min(100%, 520px);
+    height: auto;
+    aspect-ratio: 520 / 685.01;
+    margin: 48px auto 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .section {
+    padding: 52px 20px;
+  }
+
+  .title {
+    font-size: 34px;
+  }
+
+  .list {
+    margin-top: 36px;
+    gap: 24px;
+  }
+
+  .listItem {
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .iconWrap {
+    width: 58px;
+    height: 58px;
+  }
+
+  .calendarIcon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .listItem p {
+    font-size: 18px;
+    line-height: 1.35;
+  }
+
+  .image {
+    border-width: 4px;
+    border-radius: 20px;
+  }
+}

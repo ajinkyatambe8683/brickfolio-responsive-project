@@ -1,0 +1,167 @@
+.section {
+  width: 100%;
+  max-width: 1440px;
+  min-height: 560px;
+  margin: 0 auto;
+  padding-top: 436px;
+  background: #ffffff;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+.offerBar {
+  position: relative;
+  width: 906px;
+  height: 124px;
+  margin: 0 auto;
+  padding: 16px 55px 16px 67px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.bgImage {
+  position: absolute;
+  inset: 0;
+  width: 906px;
+  height: 124px;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.priceBlock,
+.button {
+  position: relative;
+  z-index: 1;
+}
+
+.priceBlock {
+  width: 264px;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.currentPrice {
+  color: #ffffff;
+  font-size: 58px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.oldPrice {
+  position: relative;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 41px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.oldPrice::after {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 52%;
+  width: 128px;
+  height: 1px;
+  background: #ffffff;
+  transform: rotate(-16.74deg);
+  transform-origin: center;
+}
+
+.caption {
+  width: 244px;
+  margin: -2px 0 0;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.button {
+  width: 363px;
+  height: 82px;
+  border: 0;
+  border-radius: 11px;
+  background: linear-gradient(180deg, #ea7a35 0%, #ff3300 100%);
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 41px;
+  font-weight: 700;
+  line-height: 100%;
+  cursor: pointer;
+}
+
+@media (max-width: 980px) {
+  .section {
+    min-height: 440px;
+    padding-top: 328px;
+  }
+
+  .offerBar {
+    width: calc(100% - 32px);
+    height: auto;
+    min-height: 112px;
+    padding: 16px 24px;
+  }
+
+  .bgImage {
+    width: 100%;
+    height: 100%;
+  }
+
+  .currentPrice {
+    font-size: 48px;
+  }
+
+  .oldPrice {
+    font-size: 34px;
+  }
+
+  .button {
+    width: 300px;
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    min-height: 390px;
+    padding-top: 250px;
+  }
+
+  .offerBar {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+    width: calc(100% - 24px);
+    padding: 18px;
+  }
+
+  .priceBlock {
+    width: 100%;
+    text-align: center;
+  }
+
+  .priceRow {
+    justify-content: center;
+  }
+
+  .caption {
+    width: 100%;
+    margin-top: 4px;
+  }
+
+  .button {
+    width: 100%;
+    height: 64px;
+    font-size: 28px;
+  }
+}

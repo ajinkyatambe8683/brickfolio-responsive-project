@@ -1,0 +1,178 @@
+.section {
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+  min-height: 684px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #ffffff;
+  font-family: "Poppins", sans-serif;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  width: 855px;
+  margin: 0 auto;
+  padding-top: 95px;
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  color: #000000;
+  font-size: 70px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.description {
+  width: 855px;
+  margin: 44px auto 0;
+  color: #000000;
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+
+.description strong {
+  font-weight: 600;
+}
+
+.refundBox {
+  width: 726px;
+  height: 89px;
+  margin: 21px auto 0;
+  display: grid;
+  place-items: center;
+  border: 3px solid #ff7a00;
+  border-radius: 13px;
+  color: #ff7a00;
+  font-size: 43px;
+  font-weight: 700;
+  line-height: 100%;
+}
+
+.note {
+  margin: 27px 0 0;
+  color: #000000;
+  font-size: 29px;
+  font-weight: 400;
+  line-height: 100%;
+}
+
+.cta {
+  width: 776.16px;
+  height: 89px;
+  margin-top: 29px;
+  border: 0;
+  border-radius: 13px;
+  background: #ff7a00;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 43px;
+  font-weight: 700;
+  line-height: 100%;
+  cursor: pointer;
+}
+
+.leftShape,
+.rightShape {
+  position: absolute;
+  top: 0;
+  width: 320px;
+  height: 684px;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.leftShape {
+  left: 0;
+}
+
+.rightShape {
+  right: 0;
+}
+
+@media (max-width: 1100px) {
+  .content {
+    width: min(100%, 760px);
+    padding: 84px 32px 0;
+  }
+
+  .title {
+    font-size: clamp(46px, 6vw, 70px);
+  }
+
+  .description {
+    width: 100%;
+    font-size: clamp(24px, 3.4vw, 34px);
+  }
+
+  .refundBox,
+  .cta {
+    width: min(100%, 726px);
+  }
+
+  .refundBox,
+  .cta {
+    font-size: clamp(28px, 4vw, 43px);
+  }
+
+  .leftShape,
+  .rightShape {
+    width: 210px;
+  }
+}
+
+@media (max-width: 576px) {
+  .section {
+    min-height: 620px;
+  }
+
+  .content {
+    padding: 72px 20px 0;
+  }
+
+  .title {
+    font-size: 42px;
+    line-height: 1.12;
+  }
+
+  .description {
+    margin-top: 28px;
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .refundBox {
+    height: auto;
+    min-height: 68px;
+    margin-top: 24px;
+    padding: 12px 16px;
+    border-width: 2px;
+    font-size: 24px;
+  }
+
+  .note {
+    margin-top: 24px;
+    font-size: 22px;
+  }
+
+  .cta {
+    height: auto;
+    min-height: 68px;
+    margin-top: 24px;
+    padding: 12px 18px;
+    font-size: 24px;
+  }
+
+  .leftShape,
+  .rightShape {
+    width: 120px;
+    opacity: 0.45;
+  }
+}
